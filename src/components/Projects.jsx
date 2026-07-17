@@ -10,7 +10,7 @@ function Projects() {
       description: "Proyecto academico-educativo con informacion sobre las abejas meliponas que hay en la sede del atlantico, con el fin de crear conciencia sobre su importancia y fomentar su conservación.",
       tags: ["PHP", "JavaScript", "🟢 En Proceso"],
       github: "https://github.com/yoselinporras/TCUAbejas.git", // Cambia por tus repos reales
-      demo: "https://abejasmeliponas.fwh.is/" // Enlace opcional
+      demo: "https://abejastcu.great-site.net/" // Enlace opcional
     },
     {
       title: "Sistema Hotelero",
