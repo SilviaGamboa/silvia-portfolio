@@ -9,7 +9,6 @@ import {
   FaLayerGroup,
   FaUsers,
   FaChartBar,
-  FaCode,
 } from "react-icons/fa";
 
 import {
@@ -45,7 +44,6 @@ const groups = [
       { icon: <TbApi />, name: "APIs REST" },
       { icon: <FaDatabase />, name: "Entity Framework" },
       { icon: <FaDatabase />, name: "Dapper" },
-      { icon: <FaCode />, name: "VB.NET" },
       { icon: <SiNodedotjs />, name: "Node.js" },
       { icon: <SiExpress />, name: "Express" },
       { icon: <FaJava />, name: "Java" },

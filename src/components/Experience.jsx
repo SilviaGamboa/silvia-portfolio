@@ -6,7 +6,7 @@ import { FaBriefcase, FaGraduationCap } from "react-icons/fa";
 const jobs = [
   {
     id: "ab",
-    tags: ["C#", "ASP.NET MVC", "VB.NET", "JavaScript", "Entity Framework", "SQL Server", "DevExpress / DevExtreme"],
+    tags: ["C#", "ASP.NET MVC", "JavaScript", "Entity Framework", "SQL Server", "DevExpress / DevExtreme"],
   },
   { id: "ucr", tags: [] },
 ];
