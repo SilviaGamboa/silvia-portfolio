@@ -1,6 +1,10 @@
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
+import { FaLanguage, FaCertificate } from "react-icons/fa";
 
 function About() {
+  const { t } = useTranslation();
+
   return (
     <motion.section
       id="about"
@@ -8,23 +12,37 @@ function About() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
     >
-      <h2 className="section-title">
-  
-  SOBRE MÍ
-</h2>
+      <h2 className="section-title">{t("about.title")}</h2>
 
-      <div className="card">
-        <p>
-          Soy estudiante de Informática Empresarial con enfoque en desarrollo Fullstack, con experiencia en la construcción de 
-aplicaciones web utilizando .NET, Angular y SQL Server. Interesada en desarrollar soluciones eficientes y en continuar 
-fortaleciendo mis habilidades en entornos de trabajo colaborativos.
-        </p>
+      <div className="about-grid">
+        <div className="card about-text">
+          <p>{t("about.p1")}</p>
+          <p>{t("about.p2")}</p>
+        </div>
 
-        <br />
+        <div className="about-side">
+          <div className="card about-mini">
+            <h3>
+              <FaLanguage /> {t("about.languagesTitle")}
+            </h3>
+            <ul>
+              {t("about.languages", { returnObjects: true }).map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
 
-        <p>
-          He trabajado con React, Angular, ASP.NET Core, PHP y SQL Server en proyectos académicos y personales.
-        </p>
+          <div className="card about-mini">
+            <h3>
+              <FaCertificate /> {t("about.certsTitle")}
+            </h3>
+            <ul>
+              {t("about.certs", { returnObjects: true }).map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
     </motion.section>
   );

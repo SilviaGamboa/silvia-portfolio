@@ -1,76 +1,112 @@
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 
-// Importaciones de FontAwesome (100% estables)
 import {
-  FaReact,
-  FaAngular,
-  FaGitAlt,
-  FaGithub,
-  FaHtml5,
-  FaCss3Alt,
-  FaDatabase,
-  FaPhp,
-  FaBoxes,
-  FaProjectDiagram,
   FaJava,
-  FaNodeJs,
-  FaCode // <-- Reemplazo excelente y universal para C# (Código)
+  FaDatabase,
+  FaProjectDiagram,
+  FaBoxes,
+  FaLayerGroup,
+  FaUsers,
+  FaChartBar,
+  FaCode,
 } from "react-icons/fa";
 
-// Importaciones de SimpleIcons (Solo las que ya probamos que sí funcionan)
 import {
   SiDotnet,
-  SiFlutter,
-  SiJavascript,
+  SiAngular,
+  SiReact,
   SiTypescript,
-  SiMongodb
+  SiJavascript,
+  SiHtml5,
+  SiCss,
+  SiFlutter,
+  SiBootstrap,
+  SiDevexpress,
+  SiNodedotjs,
+  SiExpress,
+  SiPhp,
+  SiMongodb,
+  SiGit,
+  SiGithub,
+  SiFigma,
 } from "react-icons/si";
 
+import { TbBrandCSharp, TbApi, TbSql } from "react-icons/tb";
+
+// Skills agrupadas por categoría (el nombre del grupo se traduce en src/i18n.js)
+const groups = [
+  {
+    id: "backend",
+    skills: [
+      { icon: <TbBrandCSharp />, name: "C#" },
+      { icon: <SiDotnet />, name: ".NET / ASP.NET Core" },
+      { icon: <SiDotnet />, name: "ASP.NET MVC" },
+      { icon: <TbApi />, name: "APIs REST" },
+      { icon: <FaDatabase />, name: "Entity Framework" },
+      { icon: <FaDatabase />, name: "Dapper" },
+      { icon: <FaCode />, name: "VB.NET" },
+      { icon: <SiNodedotjs />, name: "Node.js" },
+      { icon: <SiExpress />, name: "Express" },
+      { icon: <FaJava />, name: "Java" },
+      { icon: <SiPhp />, name: "PHP" },
+    ],
+  },
+  {
+    id: "frontend",
+    skills: [
+      { icon: <SiAngular />, name: "Angular" },
+      { icon: <SiReact />, name: "React" },
+      { icon: <SiTypescript />, name: "TypeScript" },
+      { icon: <SiJavascript />, name: "JavaScript" },
+      { icon: <SiHtml5 />, name: "HTML5" },
+      { icon: <SiCss />, name: "CSS3" },
+      { icon: <SiDevexpress />, name: "DevExpress / DevExtreme" },
+      { icon: <SiBootstrap />, name: "Bootstrap" },
+      { icon: <SiFlutter />, name: "Flutter" },
+    ],
+  },
+  {
+    id: "data",
+    skills: [
+      { icon: <TbSql />, name: "SQL Server" },
+      { icon: <SiMongodb />, name: "MongoDB" },
+    ],
+  },
+  {
+    id: "tools",
+    skills: [
+      { icon: <FaProjectDiagram />, name: "Clean Architecture" },
+      { icon: <FaBoxes />, name: "DDD" },
+      { icon: <FaLayerGroup />, name: "MVC" },
+      { icon: <FaUsers />, name: "Scrum" },
+      { icon: <SiGit />, name: "Git" },
+      { icon: <SiGithub />, name: "GitHub" },
+      { icon: <SiFigma />, name: "Figma" },
+      { icon: <FaChartBar />, name: "Power BI" },
+    ],
+  },
+];
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.04 },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 15 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.4, ease: "easeOut" },
+  },
+};
+
 function Skills() {
-  const skills = [
-    // --- FRONTEND & MOBILE ---
-    { icon: <FaReact />, name: "React" },
-    { icon: <FaAngular />, name: "Angular" },
-    { icon: <SiTypescript />, name: "TypeScript" },
-    { icon: <SiJavascript />, name: "JavaScript" },
-    { icon: <SiFlutter />, name: "Flutter" },
-    
-    // --- BACKEND & DATABASES ---
-    { icon: <FaNodeJs />, name: "Node.js" },
-    { icon: <SiDotnet />, name: "ASP.NET Core" },
-    { icon: <FaCode />, name: "C#" }, // <-- Solución definitiva sin errores de módulo
-    { icon: <FaJava />, name: "Java" },
-    { icon: <FaPhp />, name: "PHP" },
-    { icon: <FaDatabase />, name: "SQL Server" },
-    { icon: <SiMongodb />, name: "MongoDB" },
-    
-    // --- ARQUITECTURA Y DISEÑO ---
-    { icon: <FaProjectDiagram />, name: "Clean Architecture" },
-    { icon: <FaBoxes />, name: "DDD (Domain-Driven Design)" },
-    
-    // --- HERRAMIENTAS & MAQUETACIÓN ---
-    { icon: <FaGitAlt />, name: "Git" },
-    { icon: <FaGithub />, name: "GitHub" },
-    { icon: <FaHtml5 />, name: "HTML" },
-    { icon: <FaCss3Alt />, name: "CSS" }
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.05 }
-    }
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 15 },
-    visible: { 
-      opacity: 1, 
-      y: 0, 
-      transition: { duration: 0.4, ease: "easeOut" } 
-    }
-  };
+  const { t } = useTranslation();
 
   return (
     <motion.section
@@ -80,30 +116,34 @@ function Skills() {
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
     >
-      <h2 className="section-title">
-        STACK TECNOLÓGICO
-      </h2>
+      <h2 className="section-title">{t("skills.title")}</h2>
 
-      <motion.div 
-        className="skills-grid"
-        variants={containerVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-50px" }}
-      >
-        {skills.map((skill) => (
-          <motion.div 
-            className="skill-card" 
-            key={skill.name}
-            variants={itemVariants}
-          >
-            <div className="skill-icon">
-              {skill.icon}
-            </div>
-            <p>{skill.name}</p>
-          </motion.div>
+      <div className="skills-groups">
+        {groups.map((group) => (
+          <div className="skills-group" key={group.id}>
+            <h3>{t(`skills.groups.${group.id}`)}</h3>
+
+            <motion.div
+              className="skills-grid"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-50px" }}
+            >
+              {group.skills.map((skill) => (
+                <motion.div
+                  className="skill-card"
+                  key={skill.name}
+                  variants={itemVariants}
+                >
+                  <div className="skill-icon">{skill.icon}</div>
+                  <p>{skill.name}</p>
+                </motion.div>
+              ))}
+            </motion.div>
+          </div>
         ))}
-      </motion.div>
+      </div>
     </motion.section>
   );
 }
