@@ -26,6 +26,8 @@ import {
   SiExpress,
   SiPhp,
   SiMongodb,
+  SiPostgresql,
+   SiMysql,
   SiGit,
   SiGithub,
   SiFigma,
@@ -68,6 +70,8 @@ const groups = [
     id: "data",
     skills: [
       { icon: <TbSql />, name: "SQL Server" },
+      { icon: <SiPostgresql />, name: "PostgreSQL" },
+      { icon: <SiMysql />, name: "MySQL" },
       { icon: <SiMongodb />, name: "MongoDB" },
     ],
   },
