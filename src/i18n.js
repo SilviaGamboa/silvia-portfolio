@@ -88,10 +88,11 @@ const resources = {
             company: "A&B Technology Solutions",
             period: "Ago 2026 – Nov 2026 · 527 horas",
             points: [
-              "Desarrollo y mantenimiento de módulos de un ERP empresarial con enfoque clínico en producción, implementando historias de usuario de punta a punta (frontend, backend y base de datos).",
-              "Contabilidad: gestión de cuentas bancarias, cuentas por pagar, asientos contables y registro de activos fijos (donaciones y reingresos).",
-              "Compras y Recursos Humanos: historial de requisiciones, simulaciones de aumentos salariales y conceptos de planilla.",
-              "Acceso a datos con Entity Framework y SQL Server, interfaces y reportes con DevExpress/DevExtreme, Git y documentación técnica.",
+              "Desarrollo y mantenimiento de módulos de un ERP empresarial con enfoque clínico en producción, implementando casos de uso de punta a punta (frontend, backend y base de datos).",
+              "Contabilidad: mejoras al módulo de bancos, cartera de documentos por pagar (listado y aprobación), conceptos de gasto con simulación previa y aplicación a cuentas contables, y registro de activos fijos (donaciones y reingresos).",
+              "Compras y Recursos Humanos: historial de requisiciones con carga de documentos y simulaciones de aumentos salariales.",
+              "Revisión y corrección de procedimientos almacenados, scripts para producción, reportes exportables a PDF y Excel con DevExpress/DevExtreme y Git.",
+              "Revisión de historias de usuario y documentación contra lo desarrollado, y pruebas funcionales de pantallas y flujos.",
             ],
           },
           ucr: {
@@ -127,7 +128,7 @@ const resources = {
       },
       about: {
         title: "SOBRE MÍ",
-        p1: "Soy desarrolladora Full Stack, egresada del Bachillerato en Informática Empresarial de la Universidad de Costa Rica. En mi práctica profesional en A&B Technology Solutions trabajé en un ERP empresarial con enfoque clínico en producción, en módulos de Contabilidad, Compras y Recursos Humanos, con C#, ASP.NET MVC, Entity Framework y SQL Server.",
+        p1: "Soy desarrolladora Full Stack, egresada del Bachillerato en Informática Empresarial de la Universidad de Costa Rica. En mi práctica profesional en A&B Technology Solutions trabajé en un ERP empresarial con enfoque clínico en producción, en módulos de Contabilidad, Compras y Recursos Humanos, con C#, ASP.NET Core MVC, Entity Framework Core y SQL Server.",
         p2: "Me gusta construir soluciones completas, desde la base de datos hasta la interfaz, y cuidar que se vean bien y sean fáciles de usar. En mis proyectos he aplicado Clean Architecture, APIs REST, Angular y React, y he sido Scrum Master de mi equipo.",
         languagesTitle: "Idiomas",
         languages: [
@@ -236,10 +237,11 @@ const resources = {
             company: "A&B Technology Solutions",
             period: "Aug 2026 – Nov 2026 · 527 hours",
             points: [
-              "Developed and maintained modules of a clinical enterprise ERP in production, delivering user stories end to end (frontend, backend and database).",
-              "Accounting: bank accounts, accounts payable, journal entries and fixed asset registration (donations and re-entries).",
-              "Purchasing and Human Resources: requisition history, salary increase simulations and payroll concepts.",
-              "Data access with Entity Framework and SQL Server, DevExpress/DevExtreme interfaces and reports, Git and technical documentation.",
+              "Developed and maintained modules of a clinical enterprise ERP in production, delivering use cases end to end (frontend, backend and database).",
+              "Accounting: improvements to the banking module, payable documents portfolio (listing and approval), expense concepts with a preview simulation applied to ledger accounts, and fixed asset registration (donations and re-entries).",
+              "Purchasing and Human Resources: requisition history with document upload and salary increase simulations.",
+              "Reviewed and fixed stored procedures, production change scripts, PDF/Excel exportable reports with DevExpress/DevExtreme, and Git.",
+              "Reviewed user stories and documentation against the implementation, and ran functional testing of screens and flows.",
             ],
           },
           ucr: {
@@ -275,7 +277,7 @@ const resources = {
       },
       about: {
         title: "ABOUT ME",
-        p1: "I'm a Full Stack Developer and a Business Informatics graduate from the University of Costa Rica. During my internship at A&B Technology Solutions I worked on a clinical enterprise ERP in production, on Accounting, Purchasing and Human Resources modules, using C#, ASP.NET MVC, Entity Framework and SQL Server.",
+        p1: "I'm a Full Stack Developer and a Business Informatics graduate from the University of Costa Rica. During my internship at A&B Technology Solutions I worked on a clinical enterprise ERP in production, on Accounting, Purchasing and Human Resources modules, using C#, ASP.NET Core MVC, Entity Framework Core and SQL Server.",
         p2: "I enjoy building complete solutions, from the database to the interface, and making sure they look good and are easy to use. In my projects I've applied Clean Architecture, REST APIs, Angular and React, and I've served as Scrum Master for my team.",
         languagesTitle: "Languages",
         languages: [
