@@ -90,7 +90,7 @@ const resources = {
             points: [
               "Desarrollo y mantenimiento de módulos de un ERP empresarial con enfoque clínico en producción, implementando casos de uso de punta a punta (frontend, backend y base de datos).",
               "Contabilidad: mejoras al módulo de bancos, cartera de documentos por pagar (listado y aprobación), conceptos de gasto con simulación previa y aplicación a cuentas contables, y registro de activos fijos (donaciones y reingresos).",
-              "Compras y Recursos Humanos: historial de requisiciones con carga de documentos y simulaciones de aumentos salariales.",
+              "Compras y Recursos Humanos: historial de requisiciones y simulaciones de aumentos salariales.",
               "Revisión y corrección de procedimientos almacenados, scripts para producción, reportes exportables a PDF y Excel con DevExpress/DevExtreme y Git.",
               "Revisión de historias de usuario y documentación contra lo desarrollado, y pruebas funcionales de pantallas y flujos.",
             ],
@@ -239,7 +239,7 @@ const resources = {
             points: [
               "Developed and maintained modules of a clinical enterprise ERP in production, delivering use cases end to end (frontend, backend and database).",
               "Accounting: improvements to the banking module, payable documents portfolio (listing and approval), expense concepts with a preview simulation applied to ledger accounts, and fixed asset registration (donations and re-entries).",
-              "Purchasing and Human Resources: requisition history with document upload and salary increase simulations.",
+              "Purchasing and Human Resources: requisition history and salary increase simulations.",
               "Reviewed and fixed stored procedures, production change scripts, PDF/Excel exportable reports with DevExpress/DevExtreme, and Git.",
               "Reviewed user stories and documentation against the implementation, and ran functional testing of screens and flows.",
             ],
